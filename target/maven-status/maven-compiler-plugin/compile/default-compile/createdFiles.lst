@@ -1,0 +1,6 @@
+com/biblioteca/model/Livro.class
+com/biblioteca/Main.class
+com/biblioteca/model/Editora.class
+com/biblioteca/model/Autor.class
+com/biblioteca/dao/LivroDAO.class
+com/biblioteca/model/TipoPublicacao.class
